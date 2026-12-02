@@ -1,4 +1,5 @@
-// Dog is the "model" for this project: it stores the pet's data and
+// AI generated (cursor) and reviewed by Ms Morris's TA 
+//Dog is the "model" for this project: it stores the pet's data and
 // changes that data when the player takes an action.
 //
 // This class does NOT draw the window. PetApp.java creates the buttons

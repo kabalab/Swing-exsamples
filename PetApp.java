@@ -1,3 +1,4 @@
+// AI generated (cursor) and reviewed by Ms Morris's TA
 // PetApp builds the Swing window and wires the buttons to the Dog.
 //
 // How the pieces fit together:
